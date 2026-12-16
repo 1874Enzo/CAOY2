@@ -1,0 +1,10 @@
+# Display-only repository. New media must be reviewed before adding.
+*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/NOTICE.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/config.yml
+!/.github/ISSUE_TEMPLATE/problem.md
