@@ -1,0 +1,42 @@
+name: 报告运行问题
+description: 遇到黑屏、卡顿、穿墙、触控异常或链接失效。
+title: "【故障】"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这里会公开显示。** 请先[搜索已有问题](https://github.com/1874Enzo/CAOY2/issues?q=is%3Aissue)，遇到同一问题时直接补充评论。
+        建筑和陈设的还原问题请在[漫游现场](https://cy2.byjamold.com/)点「纠错」。请勿粘贴私人照片、联系方式、纠错编号或后台链接。
+  - type: dropdown
+    id: where
+    attributes:
+      label: 在哪里遇到问题？
+      options:
+        - 在线试玩
+        - 离线体验
+        - GitHub 页面或说明文档
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 设备和运行环境
+      placeholder: 例如 iPhone 15、iOS 18、Safari，或 Windows 11、Chrome
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 从哪里开始，做了哪些操作？
+      description: 写出地点名或菜单名就可以。如果偶尔才发生，也请说明。
+      placeholder: 在小剧场坐下，切到其他应用，再切回来，按起身。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 实际发生了什么？原本希望怎样？
+      placeholder: 例如已经起身，但摇杆没有回中，人物还在往前走。
+    validations:
+      required: true

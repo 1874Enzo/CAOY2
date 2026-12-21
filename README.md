@@ -10,6 +10,19 @@
 
 这是我按校友回忆、照片和影像复原的**上海市曹杨第二中学本部**。打开浏览器就能走进校园，手机和电脑都能玩，无需安装或登录。
 
+## 一起完善校园
+
+| 你想做的事 | 从这里开始 |
+| --- | --- |
+| 记得某处以前的样子 | [和校友聊聊](https://github.com/1874Enzo/CAOY2/discussions/categories/general)，带上大致年份。要附实拍照片，请在[漫游页面](https://cy2.byjamold.com/)点「纠错」私下提交。 |
+| 遇到黑屏、卡顿、穿墙或操作失灵 | [查找已有问题](https://github.com/1874Enzo/CAOY2/issues?q=is%3Aissue)，可以直接评论补充。没有相同记录时，[报告故障](https://github.com/1874Enzo/CAOY2/issues/new?template=01-bug.yml)。 |
+| 有个想法，或想问怎么玩 | [讨论想法](https://github.com/1874Enzo/CAOY2/discussions/categories/ideas) · [去问答区](https://github.com/1874Enzo/CAOY2/discussions/categories/q-a) · [提交具体改进](https://github.com/1874Enzo/CAOY2/issues/new?template=02-feature.yml) |
+| 想改说明、修链接或完善表单 | 读[贡献指南](CONTRIBUTING.md)，从一个小改动开始，再[提交 PR](https://github.com/1874Enzo/CAOY2/compare)。 |
+
+[浏览全部讨论](https://github.com/1874Enzo/CAOY2/discussions) · [选择反馈入口](https://github.com/1874Enzo/CAOY2/issues/new/choose) · [社区约定](CODE_OF_CONDUCT.md) · [私下报告安全问题](SECURITY.md)
+
+目前开放文档和协作表单的 PR，漫游源码和模型工程暂未公开。GitHub 上的讨论、Issue、PR 和附件人人可见，请勿上传私人照片、联系方式和纠错编号。
+
 ## 选个地方出发
 
 点击下方实机截图，直接进入对应场景。想看看整座校园，切换到[全校鸟瞰](https://cy2.byjamold.com/#orbit)。
@@ -34,7 +47,7 @@
 2. 在截图上圈一下，或写一句记忆中的样子。记得年份的话，也可以一起写上。
 3. 点「提交纠错」，看到八位编号就提交成功了。可选附一张自己有权分享的照片，请避开人脸和姓名。
 
-纠错由作者私下接收。[GitHub Issues](https://github.com/1874Enzo/CAOY2/issues/new/choose) 适合报告黑屏、操作失灵等技术问题，内容公开可见。
+站内纠错由作者私下接收，无需 GitHub 账号。
 
 ## 关于复原
 

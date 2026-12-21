@@ -1,10 +1,15 @@
-# Display-only repository. New media must be reviewed before adding.
+# Keep new files out by default. The existing gallery remains tracked.
 *
 !/.gitignore
 !/README.md
 !/CHANGELOG.md
 !/NOTICE.md
+!/CONTRIBUTING.md
+!/CODE_OF_CONDUCT.md
+!/SECURITY.md
 !/.github/
 !/.github/ISSUE_TEMPLATE/
-!/.github/ISSUE_TEMPLATE/config.yml
-!/.github/ISSUE_TEMPLATE/problem.md
+!/.github/ISSUE_TEMPLATE/*.yml
+!/.github/DISCUSSION_TEMPLATE/
+!/.github/DISCUSSION_TEMPLATE/*.yml
+!/.github/PULL_REQUEST_TEMPLATE.md

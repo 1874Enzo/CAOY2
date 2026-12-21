@@ -1,0 +1,12 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎分享你发现的漫游路线、操作技巧或参与项目的心得。请只分享有权公开的文字和链接，保护他人隐私。实拍照片和位置纠错请在[校园漫游](https://cy2.byjamold.com/)内私下提交。
+  - type: textarea
+    id: discovery
+    attributes:
+      label: 有什么想分享的发现？
+      placeholder: 比如从哪里开始，怎样走到一个有趣的视角，或用什么方法改善了游玩体验。
+    validations:
+      required: true

@@ -1,5 +1,14 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 校园场景纠错（仅作者接收）
+  - name: 建筑或陈设和记忆不符？在漫游里私下纠错
     url: https://cy2.byjamold.com/
-    about: 进入漫游，走到现场后点「纠错」，可圈出位置或补充照片。
+    about: 到现场点「纠错」或按 F，圈出位置，补充大致年份。照片请走这个入口。
+  - name: 交流校园回忆和初步想法
+    url: https://github.com/1874Enzo/CAOY2/discussions
+    about: 和其他校友讨论不同年份的变化，或给已有话题补充一条评论。
+  - name: 咨询玩法或参与方式
+    url: https://github.com/1874Enzo/CAOY2/discussions/categories/q-a
+    about: 在问答区提问，找到解决方法后可标记答案。
+  - name: 私下报告安全或隐私问题
+    url: https://github.com/1874Enzo/CAOY2/security/policy
+    about: 查看私下联系办法，请勿在公开页面贴出凭据、个人信息或漏洞细节。

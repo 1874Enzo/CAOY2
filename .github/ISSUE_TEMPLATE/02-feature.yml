@@ -1,0 +1,29 @@
+name: 提出具体改进
+description: 建议增加一种操作、改善无障碍体验、补充文档或优化性能。
+title: "【建议】"
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **提交后内容公开。** 可以先[看看已有建议](https://github.com/1874Enzo/CAOY2/issues?q=is%3Aissue%20label%3Aenhancement)，或在[想法区](https://github.com/1874Enzo/CAOY2/discussions/categories/ideas)一起讨论。
+        校园实景资料请在[漫游](https://cy2.byjamold.com/)中私下提交。这里请勿附上真实个人信息、私密链接或照片。
+  - type: textarea
+    id: need
+    attributes:
+      label: 什么情况下需要这个改进？
+      placeholder: 例如用左手拿手机时，很难够到右上角的按钮。
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 希望改成怎样？怎么知道它好用了？
+      placeholder: 例如可以把常用按钮切换到左侧，换方向后仍然方便操作。
+    validations:
+      required: true
+  - type: input
+    id: related
+    attributes:
+      label: 相关讨论或已有尝试（选填）
+      placeholder: 可以填写公开讨论的编号，或说说自己愿意参与的部分。

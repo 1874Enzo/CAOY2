@@ -1,0 +1,12 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎问玩法和参与方式。描述设备和操作通常就够了，请不要上传含有个人信息、管理链接或密钥的截图。得到帮助后，可以把有用的回复标记为答案。
+  - type: textarea
+    id: question
+    attributes:
+      label: 想做什么？在哪一步遇到了困难？
+      placeholder: 例如手机锁定竖屏时，怎样才能横屏看校园？
+    validations:
+      required: true

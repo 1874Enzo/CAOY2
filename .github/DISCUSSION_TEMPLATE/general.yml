@@ -1,0 +1,13 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎聊聊记忆中的曹二。可以写下大致年代和地点，让不同届的校友一起补充。
+        讨论会公开显示，请省略姓名、班级、联系方式、敏感位置和私人照片。想圈出模型中需要修正的地方，请进[校园漫游](https://cy2.byjamold.com/)点「纠错」。
+  - type: textarea
+    id: story
+    attributes:
+      label: 想和大家聊些什么？
+      placeholder: 哪一年，你记得这里有什么变化？也欢迎聊聊试玩感受。
+    validations:
+      required: true

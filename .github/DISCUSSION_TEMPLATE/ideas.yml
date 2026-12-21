@@ -1,0 +1,13 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        一个初步想法也值得讨论。如果已经有明确的改法，欢迎[提交改进建议](https://github.com/1874Enzo/CAOY2/issues/new?template=02-feature.yml)。
+        这里是公开讨论区，请不要贴个人资料或实拍照片。
+  - type: textarea
+    id: idea
+    attributes:
+      label: 如果能改一处，你会改什么？
+      placeholder: 说说遇到的场景和希望得到的体验。也可以邀请其他人试试不同做法。
+    validations:
+      required: true
