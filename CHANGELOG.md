@@ -2,6 +2,36 @@
 
 [返回项目](README.md)　·　[进入校园](https://cy2.byjamold.com/#gate)
 
+## 正式版 1.2　2026 年 12 月 31 日
+
+[大陆入口](https://cy2jam.gicp.fun/)和[国际入口](https://cy2.byjamold.com/)已同步。两边继续共用原来的账号、收藏和公开留言。
+
+### 文杰楼一楼 · 广播房
+
+| [![从文杰楼电梯旁的取水通道看向广播房门口](media/radio-door.png)](https://cy2.byjamold.com/#radioRoom) | [![面向调音台和窗边的播音桌](media/radio-studio.jpg)](https://cy2.byjamold.com/#radioDesk) |
+| :---: | :---: |
+| [走到广播房门口](https://cy2.byjamold.com/#radioRoom) | [到播音台前](https://cy2.byjamold.com/#radioDesk) |
+
+校友认出了[北广场这扇窗](https://cy2.byjamold.com/#radioWindow)后面的广播房。现在能从取水通道开门进去，再从屋里把门关上。门的位置沿用原有门洞，播音桌和设备的布置按房间大小估算。
+
+### 从下课铃到上课铃
+
+在[校园广播](https://cy2.byjamold.com/#radio)点「连播」，下课铃过后是出操和做操，最后响起上课铃。也可以单独点播或随时停止。走到[文心楼一楼的钢琴](https://cy2.byjamold.com/#wxPiano)前，按 <kbd>E</kbd> 就能弹，低头对准琴凳可以坐下。
+
+| [![蓝垫教室墙上的飞镖盘](media/blue-darts.jpg)](https://cy2.byjamold.com/?time=10.25#blueDarts) | [![从小剧场北侧窗户俯瞰车库黄线坡道](media/theatre-window.jpg)](https://cy2.byjamold.com/?time=10.25#theaterGarageView) |
+| :---: | :---: |
+| [地下室 · 投三镖](https://cy2.byjamold.com/?time=10.25#blueDarts) | [小剧场 · 从北窗看车库入口](https://cy2.byjamold.com/?time=10.25#theaterGarageView) |
+
+### 换个角度逛校园
+
+- [自由飞行](https://cy2.byjamold.com/#fly)能穿过楼层，也能飞到地下。在高处把摇杆推到底或用键盘加速，穿过校园更快。普通鸟瞰仍可按 <kbd>V</kbd> 打开。
+- 「时间与天气」新增九个光影预设，可以从朝阳换到夕照，或去[雨夜的门廊](https://cy2.byjamold.com/?time=20.5&weather=rain#porch)看雨。手机会优先加载适合小屏的贴图。
+- 在「故事」里选择画板，手绘或选一张照片，调整画框大小。经过审核的共享作品会直接显示在校园里。内测时保存在浏览器里的作品仍留在原来的浏览器中。
+
+### 校友指出的细节
+
+小剧场第一排往后移了 62 厘米，让出两侧门口，舞台两边的木阶都改为四级。文杰楼东西楼梯按楼层重新排了台阶。红地板球馆的 14 张球桌换了朝向，田径场球门旁补上带透明隔板的弧面球桌。食堂小卖部改成长桌，桌上放着商品和刷卡机。
+
 ## 正式版 1.2　2026 年 12 月 27 日
 
 ### 文萃楼一楼 · 博雅人文走廊

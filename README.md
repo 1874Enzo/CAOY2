@@ -11,7 +11,27 @@
 
 这是我按校友回忆、照片和影像复原的**上海市曹杨第二中学本部**。打开浏览器就能走进校园，手机和电脑都能玩，无需安装或登录。
 
-## 正式版 1.2　从这里开始
+**曹杨二中 · JamOld和校友们复原**
+
+## 正式版 1.2　去文杰楼听广播
+
+[![文杰楼广播房里的调音台、麦克风和监听音箱](media/radio-studio.jpg)](https://cy2.byjamold.com/?time=10.25#radioDesk)
+
+站在[北广场](https://cy2.byjamold.com/#radioWindow)，透过一楼的窗户就能看到播音台。从旁边的玻璃门进大厅，沿电梯旁的取水通道走到底，就到了[广播房门口](https://cy2.byjamold.com/#radioRoom)。面向门按 <kbd>E</kbd> 或点「打开广播房门」。进屋向左看，点「校园广播」就能选节目。
+
+从[大陆入口](https://cy2jam.gicp.fun/)可以[从门口进去](https://cy2jam.gicp.fun/#radioRoom)，或[直接到播音台](https://cy2jam.gicp.fun/#radioDesk)。
+
+## 弹钢琴，或飞到校园上空
+
+| [![文心楼一楼南门厅里的三角钢琴和琴凳](media/wenxin-piano.jpg)](https://cy2.byjamold.com/?time=10.25#wxPiano) | [![从空中望向校园和路边的红瓦住宅](media/flight.jpg)](https://cy2.byjamold.com/?time=10.25#fly) |
+| :---: | :---: |
+| [文心楼 · 试试这架钢琴](https://cy2.byjamold.com/?time=10.25#wxPiano) | [飞到校园上空](https://cy2.byjamold.com/?time=10.25#fly) |
+
+走到琴前，点「弹钢琴」或按 <kbd>E</kbd>，就能用触屏、鼠标或电脑键盘演奏。想听一整段课间广播，在[校园广播](https://cy2.byjamold.com/#radio)里点「连播」，下课铃响过后是出操和做操，最后响起上课铃。
+
+也可以从[大陆入口去弹琴](https://cy2jam.gicp.fun/#wxPiano)、[听广播](https://cy2jam.gicp.fun/#radio)或[自由飞行](https://cy2jam.gicp.fun/#fly)。
+
+## 文萃楼走廊和食堂意见书
 
 | [![文萃楼一楼亮着暖色灯带的博雅人文走廊](media/mural-night.jpg)](https://cy2.byjamold.com/?time=19.5#mural) | [![食堂第一张桌上的红色意见书](media/canteen-book.jpg)](https://cy2.byjamold.com/#canteenBook) |
 | :---: | :---: |
@@ -36,6 +56,8 @@
 - **手机**　左手推摇杆，右手滑动转头。推远加速，松开停下。锁定竖屏时可以点右上角「横屏」。
 - **电脑**　单击画面，鼠标转头，<kbd>W A S D</kbd> 移动，<kbd>Shift</kbd> 加速，<kbd>Esc</kbd> 释放鼠标。
 - **坐下看看**　走近座位，轻点座面或按 <kbd>E</kbd>。用「地点」换场景，按 <kbd>L</kbd> 调整时间和天气。
+- **自由飞行**　点底栏「飞行」或按 <kbd>T</kbd> 起飞。用 <kbd>E</kbd> 上升、<kbd>Q</kbd> 下降，再按 <kbd>T</kbd> 回到起飞处。
+- **挂一幅画**　点「故事」或按 <kbd>B</kbd> 选画板。可以手绘，也可以登录后选照片，调整画框大小。共享作品通过审核后，两站都能看见。
 
 ## 一起完善校园
 
